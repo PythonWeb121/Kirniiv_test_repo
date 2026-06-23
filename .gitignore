@@ -1,0 +1,6 @@
+# для pycharm .idea/ внутринние настройки ide
+# *.iml файлы конфигурации модулей
+.idea/
+.iml
+vscode/
+*.code-workspace
